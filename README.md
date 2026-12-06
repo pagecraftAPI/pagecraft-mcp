@@ -3,6 +3,14 @@
 Reliable, fairly priced web data tools that AI agents can call through the [Apify MCP server](https://mcp.apify.com/).
 Every tool charges only per result, and agents can pay per request. Runs on Apify; you need an Apify account and API token.
 
+## Job guides for AI agents (skills)
+
+Ready-made instructions an agent can load (Claude Skills format, plain Markdown) that say which tools to call, with real inputs, prices and guardrails:
+
+- [UK supplier check](skills/uk-supplier-check/SKILL.md): due diligence, owners, UK sanctions screening and weekly re-checks for UK companies.
+- [Email list cleaning](skills/email-list-cleaning/SKILL.md): validate addresses, flag typos and disposable domains, enrich contacts from websites.
+- [Website audit](skills/website-audit/SKILL.md): AI search readiness, email security (SPF, DMARC, DKIM), screenshots and a company profile for any site.
+
 ## Connect all tools
 
 Add this as a remote (streamable HTTP) MCP server in Claude, Cursor, VS Code or any MCP client:
